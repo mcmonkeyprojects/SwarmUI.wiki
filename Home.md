@@ -1,0 +1,1 @@
+Notice: most docs are in the git repo proper @ https://github.com/mcmonkeyprojects/SwarmUI/tree/master/docs
